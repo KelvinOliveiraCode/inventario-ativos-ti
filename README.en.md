@@ -14,11 +14,11 @@ An educational lab, working and tested (25 tests).
 
 ## Features
 
-- **Collection** (`collector.py`): `get_hostname`, `get_os_info`, `get_cpu_info`, `get_ram_gb`, `get_disk_gb` — with separate paths for Windows (`wmic`/registry) and Unix (`/proc`, `sysctl`).
+- **Collection** (`collector.py`): `get_hostname`, `get_os_info`, `get_cpu_info`, `get_ram_gb`, `get_disk_gb`, with separate paths for Windows (`wmic`/registry) and Unix (`/proc`, `sysctl`).
 - **Model** (`models.py`): `Hardware`, `Software`, `Inventory`.
 - **Persistence** (`db.py`): a `Database` class (SQLite).
 - **Server** (`server.py`): `make_app(db)` builds a `BaseHTTPRequestHandler` exposing the inventory; `run` starts the service.
-- **CLI**: `inventario-ti coletar ...` and `inventario-ti servidor ...`.
+- CLI: `inventario-ti coletar ...` and `inventario-ti servidor ...`.
 
 ## Architecture
 
@@ -40,7 +40,7 @@ flowchart LR
 
 ## Repository layout
 
-```
+```text
 inventario-ativos-ti/
 ├── pyproject.toml · BRIEF.md
 ├── src/inventario_ativos_ti/
@@ -75,7 +75,7 @@ PYTHONPATH=src python -m pytest tests/
 ## Technical decisions and trade-offs
 
 - **Pure stdlib** (no psutil): runs on any Python; the trade-off is per-OS collection paths maintained by hand.
-- **Built-in http.server**: simple querying without a framework; not a production server.
+- Built-in http.server: simple querying without a framework; not a production server.
 
 ## Known limitations and roadmap
 
@@ -88,4 +88,4 @@ An individual project by Kelvin Oliveira, built with orchestrated AI agents and 
 
 ## License and author
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)

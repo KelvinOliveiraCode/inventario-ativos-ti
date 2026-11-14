@@ -14,11 +14,11 @@ Laboratório educacional funcional e testado (25 testes).
 
 ## Funcionalidades
 
-- **Coleta** (`collector.py`): `get_hostname`, `get_os_info`, `get_cpu_info`, `get_ram_gb`, `get_disk_gb` — com caminhos separados para Windows (`wmic`/registry) e Unix (`/proc`, `sysctl`).
+- **Coleta** (`collector.py`): `get_hostname`, `get_os_info`, `get_cpu_info`, `get_ram_gb`, `get_disk_gb`, com caminhos separados para Windows (`wmic`/registry) e Unix (`/proc`, `sysctl`).
 - **Modelo** (`models.py`): `Hardware`, `Software`, `Inventory`.
 - **Persistência** (`db.py`): classe `Database` (SQLite).
 - **Servidor** (`server.py`): `make_app(db)` monta um `BaseHTTPRequestHandler` que expõe o inventário; `run` sobe o serviço.
-- **CLI**: `inventario-ti coletar ...` e `inventario-ti servidor ...`.
+- CLI: `inventario-ti coletar ...` e `inventario-ti servidor ...`.
 
 ## Arquitetura
 
@@ -40,7 +40,7 @@ flowchart LR
 
 ## Estrutura do repositório
 
-```
+```text
 inventario-ativos-ti/
 ├── pyproject.toml · BRIEF.md
 ├── src/inventario_ativos_ti/
@@ -75,7 +75,7 @@ PYTHONPATH=src python -m pytest tests/
 ## Decisões técnicas e trade-offs
 
 - **Stdlib puro** (sem psutil): roda em qualquer Python; em troca, a coleta usa caminhos específicos por SO mantidos à mão.
-- **Servidor http.server embutido**: consulta simples sem framework; não é um servidor de produção.
+- Servidor http.server embutido: consulta simples sem framework; não é um servidor de produção.
 
 ## Limitações conhecidas e roadmap
 
@@ -88,4 +88,4 @@ Projeto individual de Kelvin Oliveira, construído com agentes de IA orquestrado
 
 ## Licença e autor
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
